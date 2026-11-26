@@ -54,7 +54,7 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px
 </div></header>
 <main><div class="wrap">
 <h1>Kargo Limanı — Gizlilik Politikası</h1>
-<p>Yürürlük tarihi: 13 Kasım 2026 (ilk sürüm: 16 Ekim 2026)</p>
+<p>Yürürlük tarihi: 27 Kasım 2026 (ilk sürüm: 16 Ekim 2026)</p>
 <p>Bu politika, <strong>Kargo Limanı (Cargo Harbor)</strong> mobil oyununu ("Oyun") kullandığınızda hangi bilgilerin
 işlendiğini, neden işlendiğini ve haklarınızı açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu
 ("KVKK") ve AB Genel Veri Koruma Tüzüğü ("GDPR") kapsamında <strong>veri sorumlusu</strong>:</p>
@@ -69,14 +69,14 @@ işlendiğini, neden işlendiğini ve haklarınızı açıklar. 6698 sayılı Ki
 <li>Ücretsiz oyunu desteklemek için <strong>reklam</strong> gösteririz. Reklam ortağımız Google, cihaz ve reklam bilgilerini
   işler.</li>
 <li><strong>Satın almalarınızı</strong> Google Play yürütür. Kart bilgilerinizi biz hiç görmeyiz.</li>
-<li><strong>Sıralamaya</strong> katılırsanız Google Play Oyunlar puanlarınızı ve isteğe bağlı olarak yazdığınız <strong>kaptan adını</strong>
-  tutar; kaptan adınız sıralamada diğer oyunculara görünür. Katılmak isteğe bağlıdır; kendi sunucumuz yoktur.</li>
+<li><strong>Sıralama</strong> için haftalık puanınız, toplam yıldızınız ve isteğe bağlı olarak yazdığınız <strong>kaptan adı</strong>, rastgele
+  üretilmiş anonim bir oyuncu kimliğiyle Google Firebase'teki sıralama listemize gönderilir ve diğer oyunculara
+  görünür.</li>
 </ul>
 <h2>2. İşlenen bilgiler ve amaçları</h2>
 <h3>2.1 Cihazınızda kalan bilgiler</h3>
-<p>Oyun ilerlemesi, ayarlar (ses, müzik, dil, efektler) ve isteğe bağlı olarak yazdığınız <strong>kaptan adı</strong>
-cihazınızın uygulama deposunda tutulur. Bu bilgiler bize gönderilmez ve oyunu kaldırdığınızda cihazdan silinir.
-Sıralamaya katıldıysanız kaptan adınız puanınızla birlikte Google Play Oyunlar'a da gönderilir (§2.4).</p>
+<p>Oyun ilerlemesi ve ayarlar (ses, müzik, dil, efektler) cihazınızın uygulama deposunda tutulur. Bu bilgiler
+bize gönderilmez ve oyunu kaldırdığınızda cihazdan silinir. Yalnız sıralama bilgileri (§2.4) gönderilir.</p>
 <h3>2.2 Reklamlar (Google AdMob)</h3>
 <p>Oyunda Google AdMob reklamları gösterilir: bölüm aralarında geçiş reklamı ve sizin seçtiğiniz ödüllü
 videolar (ör. "x2 altın"). Google AdMob bu amaçla şunları işleyebilir:</p>
@@ -103,24 +103,22 @@ yükleyebilmek için <strong>RevenueCat</strong> hizmetini kullanırız. Revenue
 kimliğini, satın alma geçmişini ve temel cihaz bilgilerini işler. Bu kimlik adınızla ya da hesabınızla
 bağlantılı değildir.</p>
 <p><strong>Hukuki dayanak:</strong> sözleşmenin (satın almanın) ifası ve yasal yükümlülükler (ör. vergi kayıtları).</p>
-<h3>2.4 Sıralama (Google Play Oyunlar)</h3>
-<p>Oyunda iki sıralama vardır: haftalık sevkiyat puanı ve toplam yıldız. Sıralamayı <strong>Google Play Oyunlar</strong>
-yürütür; puanlar bize değil Google'a gönderilir. Katılmak isteğe bağlıdır, oyun katılmadan da tam oynanır.
-Katılırsanız Google Play Oyunlar şunları işler:</p>
+<h3>2.4 Sıralama (Google Firebase)</h3>
+<p>Oyunda iki sıralama vardır: haftalık sevkiyat puanı ve toplam yıldız. Liste, Google'ın <strong>Firebase</strong> hizmetinde
+(Firebase Authentication ve Cloud Firestore) bizim adımıza tutulur. Bunun için şunlar işlenir:</p>
 <ul>
-<li>Play Oyunlar profiliniz (oyuncu adı ve resmi) ve oyuncu kimliğiniz,</li>
-<li>bu oyundaki puanlarınız ve sıranız,</li>
-<li>oyunda isteğe bağlı olarak yazdığınız <strong>kaptan adı</strong> (puanınızın notu olarak saklanır),</li>
-<li>Google'ın kendi hizmet tanılama ve analiz bilgileri.</li>
+<li>oyun ilk kez bağlandığında rastgele üretilen <strong>anonim oyuncu kimliği</strong> (adınızla, e-postanızla ya da Google
+  hesabınızla bağlantılı değildir),</li>
+<li>haftalık puanınız, toplam yıldızınız ve son gönderim zamanı,</li>
+<li>oyunda isteğe bağlı olarak yazdığınız <strong>kaptan adı</strong>,</li>
+<li>bağlantı sırasında Google'ın hizmeti sunmak ve kötüye kullanımı önlemek için işlediği IP adresi ve teknik
+  bilgiler.</li>
 </ul>
-<p>Oyunun sıralama ekranında Play Oyunlar oyuncu adınız yerine kaptan adınız gösterilir; ad yazmadıysanız
-"Kaptan 4821" gibi bir numara görünür. Kaptan adınız ve puanınız, Play Oyunlar profilinizin görünürlük
-ayarına göre diğer oyunculara görünür. Gerçek adınızı yazmamanızı öneririz; kaba ve hakaret içeren adlar oyunda
-kabul edilmez. Adınızı istediğiniz zaman Profil'den değiştirebilirsiniz; yeni ad bir sonraki puanınızla gider.
-Oyun yalnız bu oyunun sıralamasını okur; başka oyunlardaki verilerinize erişemez.</p>
-<p><strong>Amaç:</strong> sıralamayı sunmak. <strong>Hukuki dayanak:</strong> sizin isteğiniz üzerine sunulan hizmetin ifası.</p>
-<p>Profilinizi ve oyun verilerinizi Play Oyunlar profilinizden ya da Google hesabınızdan yönetebilir, silebilirsiniz:
-<a href="https://play.google.com/games/profile">https://play.google.com/games/profile</a></p>
+<p>Kaptan adınız ve puanınız sıralamada diğer oyunculara görünür; ad yazmadıysanız "Kaptan 4821" gibi bir numara
+görünür. Gerçek adınızı yazmamanızı öneririz; kaba ve hakaret içeren adlar oyunda kabul edilmez. Adınızı
+istediğiniz zaman Profil'den değiştirebilirsiniz.</p>
+<p><strong>Amaç:</strong> sıralamayı sunmak ve hileli puanları engellemek. <strong>Hukuki dayanak:</strong> oyunun parçası olarak sunulan
+hizmetin ifası ve oyunculara adil bir sıralama sunmaktaki meşru menfaatimiz.</p>
 <h3>2.5 Toplamadıklarımız</h3>
 <p>Rehber, fotoğraf, mikrofon, kamera, kesin konum, SMS ya da başka uygulamalardaki verilerinize erişmeyiz.
 Oyun bu izinleri istemez.</p>
@@ -151,9 +149,9 @@ Oyun bu izinleri istemez.</p>
 <td>ABD</td>
 </tr>
 <tr>
-<td>Google Play Oyunlar (Google LLC)</td>
+<td>Google Firebase (Google LLC)</td>
 <td>Sıralama</td>
-<td>ABD ve diğer</td>
+<td>ABD</td>
 </tr>
 </tbody>
 </table>
@@ -163,7 +161,7 @@ madde 9 ve GDPR'deki güvencelere (ör. standart sözleşme maddeleri) dayanır.
 <ul>
 <li>Cihazınızdaki oyun verileri: oyunu kaldırana kadar.</li>
 <li>Reklam verileri: Google'ın kendi saklama sürelerine göre.</li>
-<li>Sıralama verileri: Play Oyunlar profilinizi ya da oyun verilerinizi silene kadar (Google'da).</li>
+<li>Sıralama verileri: silinmesini isteyene kadar.</li>
 <li>Satın alma kayıtları: hakkınızı geri yükleyebilmek ve yasal yükümlülükler için gereken süre boyunca.</li>
 </ul>
 <h2>5. Haklarınız</h2>
@@ -182,7 +180,8 @@ madde 9 ve GDPR'deki güvencelere (ör. standart sözleşme maddeleri) dayanır.
 <li><strong>Reklam kimliği:</strong> Android Ayarlar → Google → Reklamlar bölümünden reklam kimliğinizi sıfırlayabilir ya da
   silebilirsiniz.</li>
 <li><strong>Oyun verileri:</strong> Oyunu kaldırmak cihazdaki bütün oyun verilerini siler.</li>
-<li><strong>Sıralama:</strong> Play Oyunlar profilinizden bu oyunun verilerini silebilir ya da profilinizi gizleyebilirsiniz.</li>
+<li><strong>Sıralama:</strong> kaydınızın silinmesi için kaevolabs@gmail.com adresine kaptan adınızı ve yaklaşık puanınızı
+  yazın; kaydı sileriz.</li>
 <li><strong>Satın alma kayıtları:</strong> silme ya da bilgi talepleriniz için kaevolabs@gmail.com adresine yazın. Talebiniz
   en geç 30 gün içinde yanıtlanır.</li>
 </ul>
