@@ -54,7 +54,7 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px
 </div></header>
 <main><div class="wrap">
 <h1>Mühür Postası — Gizlilik Politikası</h1>
-<p>Yürürlük tarihi: 9 Kasım 2026 (ilk sürüm: 20 Ekim 2026)</p>
+<p>Yürürlük tarihi: 27 Kasım 2026 (ilk sürüm: 20 Ekim 2026)</p>
 <p>Bu politika, <strong>Mühür Postası (Stamp Post)</strong> mobil oyununu ("Oyun") oynadığınızda hangi bilgilerin
 işlendiğini, neden işlendiğini ve haklarınızı açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu
 ("KVKK") ve AB Genel Veri Koruma Tüzüğü ("GDPR") kapsamında <strong>veri sorumlusu</strong>:</p>
@@ -64,21 +64,22 @@ işlendiğini, neden işlendiğini ve haklarınızı açıklar. 6698 sayılı Ki
 </ul>
 <h2>1. Kısaca</h2>
 <ul>
-<li>Oyunda hesap açılmaz. Adınızı, e-posta adresinizi, telefon numaranızı ya da kesin konumunuzu istemeyiz.</li>
-<li>Oyun ilerlemeniz (pullar, yıldızlar, albüm, puan, ayarlar, oyuncu adı ve ülke) <strong>yalnız cihazınızda</strong>
-  saklanır, bize gönderilmez. Kendi sunucumuz yoktur.</li>
+<li>Oyunda hesap açılmaz. E-posta adresinizi, telefon numaranızı ya da kesin konumunuzu istemeyiz.</li>
+<li>Oyun ilerlemeniz (pullar, yıldızlar, albüm, ayarlar) <strong>yalnız cihazınızda</strong> saklanır.</li>
+<li><strong>Sıralamalar</strong> için oyuncu adınız, ülkeniz, haftalık puanınız ve Günün Pulu sonucunuz, rastgele üretilen
+  anonim bir oyuncu kimliğiyle Google Firebase üzerindeki sıralama listemize gönderilir ve diğer oyunculara
+  gösterilir.</li>
 <li>Ücretsiz oyunu desteklemek için <strong>reklam</strong> gösteririz. Reklam ortağımız Google, cihaz ve reklam bilgilerini
   işler.</li>
 <li><strong>Satın almalarınızı</strong> Google Play yürütür. Ödeme bilgilerinizi biz hiç görmeyiz.</li>
-<li><strong>Google Play Oyunlar</strong>'da oturumunuz açıksa sıralama puanlarınızı Google tutar.</li>
 <li>Oyunda kendimize ait <strong>analitik yoktur</strong>.</li>
 </ul>
 <h2>2. İşlenen bilgiler ve amaçları</h2>
 <h3>2.1 Cihazınızda kalan bilgiler</h3>
-<p>Oyun ilerlemesi (biten pullar, yıldızlar, albüm, puan, rütbe, güçlendiriciler), ayarlar (ses, müzik, dil,
-masa rengi, hatırlatmalar) ve seçtiğiniz <strong>oyuncu adı</strong> ile <strong>ülke</strong> cihazınızın uygulama deposunda tutulur.
-Bu bilgiler bize ya da üçüncü kişilere gönderilmez. Oyunu kaldırdığınızda ya da verilerini temizlediğinizde
-silinir.</p>
+<p>Oyun ilerlemesi (biten pullar, yıldızlar, albüm, puan, rütbe, güçlendiriciler) ve ayarlar (ses, müzik, dil,
+masa rengi, hatırlatmalar) cihazınızın uygulama deposunda tutulur. Bu bilgiler bize ya da üçüncü kişilere
+gönderilmez. Oyunu kaldırdığınızda ya da verilerini temizlediğinizde silinir. Yalnız sıralama bilgileri (§2.4)
+gönderilir.</p>
 <h3>2.2 Reklamlar (Google AdMob)</h3>
 <p>Oyunda Google AdMob reklamları gösterilir: biten bir pulun ardından ara sıra tam ekran reklam ve sizin
 seçtiğiniz ödüllü videolar (ör. güçlendirici almak ya da pula kaldığınız yerden devam etmek için). Pulun
@@ -105,22 +106,23 @@ Play'den yalnız hangi ürünlere sahip olduğunuzu ya da az önce neyi satın a
 reklamları kapatır ya da güçlendiricileri ekler. Satın alma kaydını (ürün, zaman, sipariş numarası) Google
 Play tutar.</p>
 <p><strong>Hukuki sebep:</strong> sözleşmenin ifası (satın almanız) ve hukuki yükümlülükler (ör. vergi kayıtları).</p>
-<h3>2.4 Sıralamalar (Google Play Oyunlar)</h3>
-<p>Oyun iki sıralama gösterebilir: <strong>Günün Pulu</strong> (günün ilk denemesindeki hata ve süre) ve <strong>haftalık puan</strong>.
-Sıralamaları <strong>Google Play Oyunlar</strong> yürütür; puanlar bize değil Google'a gönderilir. Play Oyunlar'ı
-kullanmak isteğe bağlıdır, Oyun onsuz da tamamen oynanır. Oturumunuz açıksa Google Play Oyunlar şunları
-işler:</p>
+<h3>2.4 Sıralamalar (Google Firebase)</h3>
+<p>Oyunda iki sıralama vardır: <strong>haftalık puan</strong> ve <strong>Günün Pulu</strong> (günün ilk denemesindeki hata ve süre). Liste
+bizim adımıza Google'ın <strong>Firebase</strong> hizmetinde (Firebase Authentication ve Cloud Firestore) tutulur. Bunun için
+şunlar işlenir:</p>
 <ul>
-<li>Play Oyunlar profiliniz (oyuncu adı ve resmi) ve oyuncu kimliğiniz,</li>
-<li>bu oyundaki puanlarınız ve sıranız,</li>
-<li>Google'ın kendi hizmet tanılama ve analiz bilgileri.</li>
+<li>Oyun ilk bağlandığında rastgele üretilen <strong>anonim oyuncu kimliği</strong> (adınıza, e-postanıza ya da Google
+  hesabınıza bağlı değildir),</li>
+<li>profilinizdeki <strong>oyuncu adı</strong> ve <strong>ülke</strong>,</li>
+<li>haftalık puanınız, Günün Pulu sonucunuz (gün, hata, süre) ve son güncelleme zamanı,</li>
+<li>hizmeti sunmak ve kötüye kullanımı önlemek için bağlantı sırasında Google'ın işlediği IP adresi ve teknik
+  bilgiler.</li>
 </ul>
-<p>Play Oyunlar adınız ve puanlarınız, Play Oyunlar profilinizin görünürlük ayarına göre diğer oyunculara
-görünür. Oyunda yazdığınız oyuncu adı gönderilmez. Oyun yalnız bu oyunun sıralamalarını okuyabilir; diğer
-oyunlardaki verilerinize erişemez.</p>
-<p><strong>Amaç:</strong> sıralamaları sunmak. <strong>Hukuki sebep:</strong> istediğiniz hizmetin ifası.</p>
-<p>Profilinizi ve oyun verilerinizi Play Oyunlar profilinizden ya da Google Hesabınızdan yönetebilir veya
-silebilirsiniz: <a href="https://play.google.com/games/profile">https://play.google.com/games/profile</a></p>
+<p>Oyuncu adınız, ülkeniz ve puanlarınız sıralamada diğer oyunculara görünür. Siz bir ad seçene kadar Oyun
+"Pulcu 4821" gibi bir numara kullanır. Gerçek adınızı kullanmamanızı öneririz; kaba adları Oyun kabul etmez.
+Adınızı ve ülkenizi Profil'den her zaman değiştirebilirsiniz.</p>
+<p><strong>Amaç:</strong> sıralamaları sunmak ve hileli puanları engellemek. <strong>Hukuki sebep:</strong> Oyun'un parçası olarak sunulan
+hizmetin ifası ve bütün oyuncular için adil bir sıralamaya ilişkin meşru menfaatimiz.</p>
 <h3>2.5 Hatırlatmalar</h3>
 <p>Bildirimlere izin verirseniz Oyun hatırlatmaları (ör. Günün Pulu için akşam hatırlatması ya da hatırlatılmasını
 istediğiniz bir etkinlik) <strong>cihazınızda</strong> kurar. Bunun için cihazınızdan hiçbir veri çıkmaz. Hatırlatmaları
@@ -156,9 +158,9 @@ gösterebilir; bunlar sizi tanımlamaz.</p>
 <td>ABD ve diğer</td>
 </tr>
 <tr>
-<td>Google Play Oyunlar (Google LLC)</td>
+<td>Google Firebase (Google LLC)</td>
 <td>Sıralamalar</td>
-<td>ABD ve diğer</td>
+<td>ABD</td>
 </tr>
 </tbody>
 </table>
@@ -168,7 +170,7 @@ standart sözleşme hükümleri) <strong>yurt dışına aktarılır</strong>. Ve
 <ul>
 <li>Cihazınızdaki oyun verileri: Oyun'u kaldırana ya da verilerini temizleyene kadar.</li>
 <li>Reklam verileri: Google'ın saklama sürelerine göre.</li>
-<li>Sıralama verileri: Play Oyunlar profilinizi ya da oyun verilerinizi silene kadar (Google tutar).</li>
+<li>Sıralama verileri: silinmesini isteyene kadar.</li>
 <li>Satın alma kayıtları: satın almalarınızı geri yüklemek ve hukuki yükümlülükler için gerektiği kadar (Google
   Play tutar).</li>
 <li>Geri bildirim e-postaları: konu kapanana kadar ya da isteğiniz üzerine daha önce.</li>
@@ -188,14 +190,16 @@ standart sözleşme hükümleri) <strong>yurt dışına aktarılır</strong>. Ve
 <li><strong>Reklam onayı:</strong> seçiminizi Oyun'da Ayarlar → <strong>Gizlilik seçenekleri</strong> ile her zaman değiştirin.</li>
 <li><strong>Reklam kimliği:</strong> Android Ayarlar → Google → Reklamlar'dan sıfırlayın ya da silin.</li>
 <li><strong>Oyun verileri:</strong> Oyun'u kaldırmak ya da verilerini temizlemek cihazdaki bütün oyun verilerini siler.</li>
-<li><strong>Sıralamalar:</strong> Play Oyunlar profilinizden bu oyunun verilerini silin ya da profilinizi gizleyin.</li>
+<li><strong>Sıralamalar:</strong> kaydınızın silinmesi için oyuncu adınızı ve yaklaşık puanınızı kaevolabs@gmail.com adresine
+  yazın, sileriz. Oyunu kaldırmak sıralama kaydını silmez.</li>
 <li><strong>Diğer her şey:</strong> kaevolabs@gmail.com adresine yazın. 30 gün içinde cevap veririz.</li>
 </ul>
 <h2>6. Çocuklar</h2>
 <p>Oyun <strong>13 yaş ve üzeri</strong> kullanıcılar içindir, 13 yaş altındaki çocuklara yönelik değildir. 13 yaş altındaki
 bir çocuğun bize veri gönderdiğini düşünüyorsanız bize yazın, sileriz.</p>
 <h2>7. Güvenlik</h2>
-<p>Oyun ilerlemesi cihazınızda kalır. Hizmet sağlayıcılarla iletişim şifreli bağlantıyla (HTTPS) yapılır.</p>
+<p>Oyun ilerlemesi cihazınızda kalır. Hizmet sağlayıcılarla iletişim şifreli bağlantıyla (HTTPS) yapılır.
+Sıralama kaydını yalnız oyuncunun kendisi yazabilir ve sunucu kuralları denetler.</p>
 <h2>8. Değişiklikler</h2>
 <p>Oyun'a yeni çevrim içi özellikler (ör. bulut kaydı ya da analitik) gelirse bu politika onlar yayına çıkmadan
 önce güncellenir ve yukarıdaki tarih değişir. Önemli değişiklikler Oyun'da duyurulur. Güncel sürüm her zaman
