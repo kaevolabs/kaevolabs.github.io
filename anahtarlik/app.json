@@ -1,0 +1,10 @@
+{
+  "slug": "anahtarlik",
+  "name": "Anahtarlık",
+  "name_tr": "Anahtarlık",
+  "tagline": "A personal encrypted vault for logins, notes and reminders.",
+  "docs": [
+    "privacy"
+  ],
+  "order": 3
+}

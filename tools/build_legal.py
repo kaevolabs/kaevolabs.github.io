@@ -28,6 +28,13 @@ UI = {
     'tr': {'contact': 'İletişim'},
 }
 
+def tr_note(app):
+    # Türkçe ad İngilizceyle aynıysa parantez içinde tekrar etme
+    if app['name_tr'] == app['name']:
+        return ''
+    return f'<span class="meta">({html.escape(app["name_tr"])})</span>'
+
+
 CSS = """
 :root {
   --bg: #f7f5f0; --paper: #fffdf8; --ink: #1f2326; --muted: #5e676d; --line: #e4dfd4;
@@ -134,7 +141,7 @@ def build_home(out: Path) -> None:
             f'<a href="{doc_url(app["slug"], doc, lang)}">{DOC_TITLES[doc][lang]}{"" if lang == "en" else " (TR)"}</a>'
             for doc in app['docs'] for lang in LANGS
         )
-        items.append(f"""  <li><strong>{html.escape(app['name'])}</strong> <span class="meta">({html.escape(app['name_tr'])})</span><br>
+        items.append(f"""  <li><strong>{html.escape(app['name'])}</strong> {tr_note(app)}<br>
   {html.escape(app['tagline'])}<br>{links}</li>""")
     home = '<h1>Kaevo Labs</h1>\n<p class="meta">Independent apps and games by Mehmet Kaya.</p>\n' \
            '<ul class="apps">\n' + '\n'.join(items) + '\n</ul>'

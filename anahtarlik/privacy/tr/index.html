@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anahtarlık — Gizlilik Politikası</title>
+<meta name="description" content="Anahtarlık — Gizlilik Politikası · Kaevo Labs">
+<style>
+:root {
+  --bg: #f7f5f0; --paper: #fffdf8; --ink: #1f2326; --muted: #5e676d; --line: #e4dfd4;
+  --accent: #0b6e7a; --accent-ink: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0f1416; --paper: #151c1f; --ink: #e8e6e1; --muted: #9aa5ab; --line: #26302f;
+          --accent: #4fb8c4; --accent-ink: #0f1416; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { border-bottom: 1px solid var(--line); background: var(--paper); }
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 60px; flex-wrap: wrap; }
+.brand { font-weight: 700; letter-spacing: 0.02em; color: var(--ink); text-decoration: none; }
+.brand span { color: var(--accent); }
+.langs { display: flex; gap: 6px; }
+.langs a { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none;
+  color: var(--muted); font-size: 14px; }
+.langs a[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+main { padding: 36px 0 56px; }
+main h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+main h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+main h3 { font-size: 17px; margin: 24px 0 6px; }
+main p, main li { color: var(--ink); }
+main table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; display: block;
+  overflow-x: auto; }
+main th, main td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+main th { color: var(--muted); font-weight: 600; }
+main code { font-size: 0.92em; }
+.meta { color: var(--muted); }
+.apps { list-style: none; padding: 0; }
+.apps li { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px;
+  margin: 12px 0; }
+.apps strong { font-size: 19px; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 22px 0 40px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/">Kaevo<span>Labs</span></a>
+  <nav class="langs"><a href="/anahtarlik/privacy/">English</a><a href="/anahtarlik/privacy/tr/" aria-current=page>Türkçe</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Anahtarlık — Gizlilik Politikası</h1>
+<p>Yürürlük tarihi: 28 Kasım 2026</p>
+<p>Bu politika, Android ve Windows için kişisel şifre, not ve hatırlatma kasası olan <strong>Anahtarlık</strong>'ı
+("Uygulama") kullanırken hangi bilgilerin işlendiğini, neden işlendiğini ve haklarınızı açıklar. AB Genel
+Veri Koruma Tüzüğü ("GDPR") ve 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") bakımından
+<strong>veri sorumlusu</strong>:</p>
+<ul>
+<li><strong>Mehmet Kaya (Kaevo Labs)</strong></li>
+<li>E-posta: <strong>kaevolabs@gmail.com</strong></li>
+</ul>
+<h2>1. Kısaca</h2>
+<ul>
+<li>Uygulamaya kaydettiğiniz her şey <strong>cihazınızda şifrelenir</strong> (AES-256). Sunucumuz yoktur, verileriniz
+  bize hiç ulaşmaz.</li>
+<li>Google hesabınızı bağlarsanız Uygulama, kendi Google Drive'ınızda yalnız Uygulamanın görebildiği gizli
+  bir klasöre <strong>şifreli bir yedek</strong> ve bir <strong>kurtarma anahtarı</strong> koyar.</li>
+<li>Uygulama reklam göstermez, analitik kullanmaz, veriyi kimseyle paylaşmaz.</li>
+</ul>
+<h2>2. Neler işlenir, neden</h2>
+<h3>2.1 Cihazınızdaki veriler</h3>
+<p>Giriş bilgileriniz, notlarınız, hatırlatmalarınız ve ayarlarınız Uygulamanın cihazdaki deposunda, cihazdan
+şifresiz çıkmayan bir anahtarla şifreli olarak tutulur. Hatırlatma başlıkları, bildirimin zamanında
+gösterilebilmesi için işletim sistemine de verilir. Uygulamayı kaldırdığınızda bu veriler cihazdan silinir.</p>
+<h3>2.2 Google hesabı ve Google Drive (isteğe bağlı)</h3>
+<p>"Google ile giriş yap"ı seçtiğinizde Uygulama Google'dan yalnız şu izinleri ister:</p>
+<table>
+<thead>
+<tr>
+<th>İzin</th>
+<th>Neden</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E-posta adresiniz (<code>userinfo.email</code>, <code>openid</code>)</td>
+<td>Kasanın hangi Google hesabına ait olduğunu bilmek ve kilidinizi unuttuğunuzda kendinizi doğrulayabilmeniz için.</td>
+</tr>
+<tr>
+<td>Google Drive'da Uygulamanın kendi gizli klasörü (<code>drive.appdata</code>)</td>
+<td>Şifreli kasa yedeğini ve kurtarma anahtarını saklamak; böylece kasanızı yeni bir cihaza geri yükleyebilirsiniz.</td>
+</tr>
+</tbody>
+</table>
+<p>Uygulama Drive'ınızdaki başka hiçbir dosyayı göremez, açamaz, değiştiremez ve e-posta göndermez. Yedek
+şifrelidir; yanında duran kurtarma anahtarı, Google hesabınıza girebilen birinin yedeği açmasına izin verir.
+Bu yüzden <strong>Google hesabınızda 2 adımlı doğrulamayı açık tutun</strong>.</p>
+<p>Bu dosyalar kendi Google hesabınızda kalır ve Google tarafından
+<a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> kapsamında işlenir. Uygulamanın Google
+API'lerinden aldığı bilgileri kullanımı, Sınırlı Kullanım şartları dahil
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verisi Politikası</a>'na
+uygundur.</p>
+<h2>3. Yapmadıklarımız</h2>
+<ul>
+<li>Kişisel veri toplamayız, satmayız, paylaşmayız.</li>
+<li>Reklam, izleme ya da analitik kullanmayız.</li>
+<li>Verilerinizi alan bir sunucu işletmeyiz.</li>
+</ul>
+<h2>4. Denetiminiz ve haklarınız</h2>
+<ul>
+<li>Google bağlantısını istediğiniz zaman Google hesabınızın
+  <a href="https://myaccount.google.com/connections">üçüncü taraf bağlantıları</a> sayfasından kaldırabilirsiniz.</li>
+<li>Drive yedeğini Google Drive → Ayarlar → Uygulamaları yönet → Anahtarlık → "Gizli uygulama verilerini
+  sil" ile silebilirsiniz.</li>
+<li>Cihazdaki verileri Uygulamayı kaldırarak silebilirsiniz.</li>
+</ul>
+<p>GDPR ve KVKK kapsamında verilerinize erişme, düzeltme, silme ve işlemeye itiraz etme haklarınız vardır.
+Hakkınızda hiçbir veri tutmadığımız için bu talepler yukarıdaki denetimlerle karşılanır; aşağıdaki adresten
+bize de yazabilirsiniz.</p>
+<h2>5. Çocuklar</h2>
+<p>Uygulama kişisel bir araçtır, 13 yaşından küçük çocuklara yönelik değildir.</p>
+<h2>6. Değişiklikler</h2>
+<p>Bu politika değişirse yeni sürüm yeni yürürlük tarihiyle bu sayfada yayımlanır.</p>
+<h2>7. İletişim</h2>
+<p>kaevolabs@gmail.com</p>
+</div></main>
+<footer><div class="wrap">© 2026 Kaevo Labs · İletişim: <a href="mailto:kaevolabs@gmail.com">kaevolabs@gmail.com</a></div></footer>
+</body>
+</html>
